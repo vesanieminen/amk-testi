@@ -1,0 +1,8 @@
+@import url('./main-layout.css');
+@import url('./views/dashboard-view.css');
+@import url('./views/feed-view.css');    html, spreadsheet-view-export, grid-with-filters-view-export {
+      --lumo-primary-color: hsl(214, 85%, 44%);
+      --lumo-primary-color-50pct: hsla(214, 85%, 44%, 0.5);
+      --lumo-primary-color-10pct: hsla(214, 85%, 44%, 0.1);
+
+    }
